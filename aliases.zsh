@@ -10,8 +10,8 @@ zld() { zlab down "$@"; }
 # Open observability dashboard
 zlo() { zlab observe; }
 
-# Enter an asset
-zle() { zlab ssh "$@"; }
+# Enter an asset (not `zle`: that name is the zsh line-editor builtin plugins rely on)
+zlsh() { zlab ssh "$@"; }
 
 # Auto-detect .zlab.yaml in parent dirs and print project name
 zlab_project() {
